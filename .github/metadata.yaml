@@ -2,4 +2,5 @@ description: "Shared root namespace for NIST publications."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: NIST
 layer: standards
