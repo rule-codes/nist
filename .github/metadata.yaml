@@ -3,4 +3,4 @@ homepage: "https://rule.codes"
 readme:
   family: E
 embedded-target: NIST
-layer: standards
+class: standard
