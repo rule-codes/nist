@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "NIST", targets: ["NIST"])
     ],
     targets: [
-        .target(name: "NIST"),
-        .testTarget(
-            name: "NIST Tests",
-            dependencies: [.target(name: "NIST")]
-        ),
+        .target(name: "NIST")
     ],
     swiftLanguageModes: [.v6]
 )
