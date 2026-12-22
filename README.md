@@ -1,3 +1,30 @@
 # nist
 
-Shared root namespace for NIST publications. It declares `NIST` and nothing else. The series package nist-fips extends it with `NIST.FIPS`, which specification packages such as fips-180-4 extend with a designation (``NIST.FIPS.`180`.`4` ``).
+Shared root namespace for NIST publications.
+
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/nist", branch: "main")`
+- `.product(name: "NIST", package: "nist")`
+
+## Products
+
+- `NIST` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### NIST
+
+- `NIST` (enum)
