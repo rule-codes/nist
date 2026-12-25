@@ -1,4 +1,4 @@
-# nist
+# nist-publications
 
 Shared root namespace for NIST publications.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/nist", branch: "main")`
-- `.product(name: "NIST", package: "nist")`
+- `.package(url: "https://github.com/rule-codes/nist-publications", branch: "main")`
+- `.product(name: "NIST", package: "nist-publications")`
 
 ## Products
 
